@@ -121,6 +121,7 @@ npm run dev
 > ✅ **All relevant routes are protected** by **role-based access control** and ensure isolation between admins, teachers, and students.
 
 ---
+
 ## 🧠 Key Learnings
 
 - 🧩 Reusable and modular component design in React
